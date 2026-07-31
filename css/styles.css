@@ -201,13 +201,10 @@ a { color: var(--azul-700); text-decoration-thickness: 1px; text-underline-offse
 
 .marca { display: flex; align-items: center; gap: var(--e2); text-decoration: none; color: inherit; }
 .marca__icono {
-  display: grid;
-  place-items: center;
+  display: block;
   width: 38px; height: 38px;
   border-radius: 10px;
-  background: var(--azul-900);
-  color: var(--ambar);
-  font: 700 .85rem/1 var(--f-titulo);
+  object-fit: cover;
   flex-shrink: 0;
 }
 .marca__texto { display: flex; flex-direction: column; line-height: 1.2; }
@@ -269,11 +266,19 @@ a { color: var(--azul-700); text-decoration-thickness: 1px; text-underline-offse
 }
 .hero__grid { display: grid; gap: var(--e6); }
 
+.hero__marca-fila {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--e3);
+  margin-bottom: var(--e2);
+}
 .hero__logo {
-  width: 220px;
+  display: none;
+  width: auto;
   height: auto;
   border-radius: var(--radio-sm);
-  margin-bottom: var(--e4);
+  flex-shrink: 0;
 }
 
 .hero__bajada { font-size: 1.1rem; color: var(--gris-600); max-width: 58ch; }
@@ -701,6 +706,11 @@ a { color: var(--azul-700); text-decoration-thickness: 1px; text-underline-offse
 @media (min-width: 768px) {
   body { font-size: 18px; }
   .seccion { padding: var(--e8) 0; }
+
+  /* El logo se repite junto a la etiqueta superior solo desde tablet: en
+     móvil, la etiqueta ya ocupa casi todo el ancho y no queda espacio limpio
+     para ponerlo al lado sin que se vea apretado. */
+  .hero__logo { display: block; width: 150px; }
 
   .hamburguesa { display: none; }
   .nav {
