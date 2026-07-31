@@ -23,29 +23,32 @@ barra de direcciones muestra una ruta de archivo en vez de `localhost`.
 
 ## Publicarla en internet
 
-### Opción rápida — Netlify Drop (gratis, sin cuenta al inicio)
-1. Entra a <https://app.netlify.com/drop>.
-2. Arrastra la carpeta `BOOTCAMP` completa a la ventana.
-3. Listo. Te dan una URL tipo `algo-random.netlify.app` en segundos.
-4. Si después creas cuenta, puedes conectarle tu propio dominio.
+El código ya vive en GitHub: **[github.com/msastoquec/landing-ia-ingenieria-civil](https://github.com/msastoquec/landing-ia-ingenieria-civil)**.
 
-### Opción con dominio propio
-Cualquier hosting estático sirve: Netlify, Vercel, Cloudflare Pages o GitHub Pages. Sube
-los archivos tal cual, sin configuración especial. Después de conectar el dominio, actualiza
-la etiqueta `<link rel="canonical">` en `index.html`.
+### Conectar con Vercel (recomendado, ya que tienes cuenta)
+1. Entra a <https://vercel.com/new>.
+2. Elige "Import Git Repository" y selecciona `landing-ia-ingenieria-civil`.
+3. Vercel detecta que es un sitio estático — no cambies ningún ajuste, dale "Deploy".
+4. En un minuto te da una URL tipo `landing-ia-ingenieria-civil.vercel.app`.
+5. Desde ese momento, **cada vez que se haga `git push` a `main`, Vercel republica sola**.
+   No hay que volver a subir archivos a mano.
+6. Si quieres tu propio dominio, en el proyecto de Vercel ve a Settings → Domains.
+
+### Alternativa rápida sin cuenta — Netlify Drop
+1. Entra a <https://app.netlify.com/drop>.
+2. Arrastra la carpeta del proyecto a la ventana.
+3. Te da una URL al instante, pero sin republicación automática al hacer cambios.
+
+Después de tener un dominio final, actualiza `<link rel="canonical">` en `index.html`.
 
 ---
 
 ## Antes de publicar
 
-Lee **[CONTENIDO.md](CONTENIDO.md)**. Tiene la lista de lo que falta y tres advertencias
-que importan. En resumen, hay tres cosas que **bloquean** la publicación:
-
-1. **Falta tu número de WhatsApp** (`js/main.js`, variable `WHATSAPP`). Sin él, el formulario
-   muestra un error en vez de enviar.
-2. **Falta la política de tratamiento de datos** (pie de página). El formulario pide aceptar
-   un documento que hoy no existe — eso es un problema legal, no cosmético.
-3. **Los testimonios están vacíos.** O consigues reales, o borras la sección. No los inventes.
+Lee **[CONTENIDO.md](CONTENIDO.md)** para el detalle. Los bloqueos originales (WhatsApp,
+política de datos, testimonios) ya están resueltos. Lo único que falta para poder **vender**
+el curso de lanzamiento son tres datos dentro de la sección `id="curso"` de `index.html`:
+precio de las 5 clases pagas, fecha de inicio, y modalidad (virtual o presencial).
 
 ---
 
