@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="IA aplicada a ingenieria civil">
+  <defs>
+    <linearGradient id="fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1F33"/>
+      <stop offset="1" stop-color="#14456E"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#fondo)"/>
+
+  <!-- reticula tipo plano -->
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200"/>
+    <path d="M100 0V630M200 0V630M300 0V630M400 0V630M500 0V630M600 0V630M700 0V630M800 0V630M900 0V630M1000 0V630M1100 0V630"/>
+  </g>
+
+  <rect x="80" y="150" width="90" height="8" rx="4" fill="#F5B301"/>
+  <text x="80" y="250" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700">IA aplicada a</text>
+  <text x="80" y="330" fill="#F5B301" font-family="Segoe UI, Arial, sans-serif" font-size="64" font-weight="700">ingenieria civil</text>
+  <text x="80" y="400" fill="#E8F0F7" font-family="Segoe UI, Arial, sans-serif" font-size="30">Administracion de obra y licitaciones</text>
+  <text x="80" y="530" fill="#9DB8CE" font-family="Segoe UI, Arial, sans-serif" font-size="26">Manuel Sastoque</text>
+</svg>

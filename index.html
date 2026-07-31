@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>IA para ingeniería civil | Capacitación en administración de obra y licitaciones — Manuel Sastoque</title>
+<meta name="description" content="Capacitación práctica en inteligencia artificial para ingenieros civiles en Colombia: informes de obra, bitácoras, actas, análisis de pliegos y estructuración de propuestas para licitaciones. Talleres in-company, cohortes online y asesoría 1 a 1.">
+<meta name="author" content="Manuel Sastoque">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://ejemplo.com/"><!-- [POR CONFIRMAR] dominio final -->
+
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_CO">
+<meta property="og:title" content="IA para ingeniería civil: administración de obra y licitaciones">
+<meta property="og:description" content="Capacitación práctica para ingenieros civiles: reduce el tiempo de informes, actas y pliegos usando IA. Talleres in-company, cohortes online y asesoría 1 a 1.">
+<meta property="og:image" content="assets/og-image.svg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="IA para ingeniería civil: administración de obra y licitaciones">
+<meta name="twitter:description" content="Capacitación práctica para ingenieros civiles: reduce el tiempo de informes, actas y pliegos usando IA.">
+<meta name="twitter:image" content="assets/og-image.svg">
+
+<meta name="theme-color" content="#0B1F33">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700&display=swap">
+<link rel="stylesheet" href="css/styles.css">
+
+<!--
+  ANALÍTICA: cuando decidas medir visitas, pega aquí el script de GA4 o Plausible.
+  Recomendación: Plausible o Umami — no requieren banner de cookies porque no rastrean
+  personas individualmente, lo que te ahorra un problema legal con la Ley 1581.
+-->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "#manuel",
+      "name": "Manuel Sastoque",
+      "jobTitle": "Ingeniero civil | IA aplicada a la construcción",
+      "sameAs": ["https://www.linkedin.com/in/manuelsastoque-ia"],
+      "knowsAbout": [
+        "Inteligencia artificial aplicada",
+        "Administración de obras civiles",
+        "Licitaciones públicas",
+        "Contratación estatal",
+        "Presupuestos y análisis de precios unitarios (APU)"
+      ]
+    },
+    {
+      "@type": "Course",
+      "name": "Presupuestos de obra, APU y comparativos financieros con IA",
+      "description": "8 sesiones en vivo de 2 horas (3 gratis + 5 con costo): presupuestos y APU para propuesta y para ejecución, comparativos de propuestas, índices financieros y cálculo de utilidad, con apoyo de inteligencia artificial.",
+      "inLanguage": "es-CO",
+      "provider": { "@id": "#manuel" },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": "online",
+        "courseWorkload": "PT16H"
+      }
+    },
+    {
+      "@type": "Course",
+      "name": "IA aplicada a la administración de obras civiles y licitaciones",
+      "description": "Programa práctico para ingenieros civiles y equipos de construcción: uso de inteligencia artificial en informes de obra, bitácoras, actas, análisis de pliegos y estructuración de propuestas para licitaciones.",
+      "inLanguage": "es-CO",
+      "provider": { "@id": "#manuel" },
+      "hasCourseInstance": {
+        "@type": "CourseInstance",
+        "courseMode": ["online", "onsite"],
+        "courseWorkload": "PT12H"
+      }
+    }
+  ]
+}
+</script>
+</head>
+
+<body>
+<a class="salto-contenido" href="#inicio">Saltar al contenido</a>
+
+<!-- ============================ HEADER ============================ -->
+<header class="cabecera" id="cabecera">
+  <div class="contenedor cabecera__fila">
+    <a class="marca" href="#inicio" aria-label="Inicio">
+      <span class="marca__icono" aria-hidden="true">MS</span>
+      <span class="marca__texto">
+        <strong>Manuel Sastoque</strong>
+        <small>IA para ingeniería civil</small>
+      </span>
+    </a>
+
+    <button class="hamburguesa" id="btnMenu" aria-expanded="false" aria-controls="navPrincipal" aria-label="Abrir menú">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
+
+    <nav class="nav" id="navPrincipal" aria-label="Navegación principal">
+      <ul class="nav__lista">
+        <li><a href="#curso">Curso gratis</a></li>
+        <li><a href="#programas">Programas</a></li>
+        <li><a href="#modalidades">Modalidades</a></li>
+        <li><a href="#proceso">Cómo funciona</a></li>
+        <li><a href="#quien-soy">Quién soy</a></li>
+        <li><a href="#faq">Preguntas</a></li>
+      </ul>
+      <a class="boton boton--acento nav__cta" href="#inscripcion">Agenda tu diagnóstico</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+
+<!-- ============================ HERO ============================ -->
+<section class="hero">
+  <div class="contenedor hero__grid">
+    <div class="hero__texto">
+      <p class="etiqueta">Capacitación en IA · Ingeniería civil · Colombia</p>
+      <h1>Deja de perder los fines de semana armando informes de obra y pliegos de licitación.</h1>
+      <p class="hero__bajada">
+        Capacitación práctica en inteligencia artificial para ingenieros civiles, residentes,
+        interventores y equipos de licitaciones. No es teoría: trabajamos sobre
+        <strong>tus propios documentos</strong> — tus informes, tus actas, tus pliegos — y
+        sales con flujos de trabajo que puedes usar el lunes siguiente.
+      </p>
+
+      <div class="fila-cta">
+        <a class="boton boton--acento boton--grande" href="#curso">Inscríbete a las 3 clases gratis</a>
+        <a class="boton boton--fantasma boton--grande" href="#programas">Ver los dos programas</a>
+      </div>
+
+      <ul class="cifras-destacadas">
+        <li><strong>+30 años</strong><span>en obra civil y contratación</span></li>
+        <li><strong>USD 7.9M+</strong><span>en licitaciones adjudicadas</span></li>
+        <li><strong>30-40%</strong><span>de reducción de costos lograda en proyecto</span></li>
+      </ul>
+    </div>
+
+    <div class="hero__panel">
+      <!--
+        Tabla real (no divs decorativos): antes esto llevaba aria-hidden="true" y un
+        lector de pantalla no recibía nada de esta comparación de tiempos, que es
+        contenido de venta real, no decorativo.
+      -->
+      <div class="tabla-comparativa-envoltorio">
+        <table class="tabla-comparativa">
+          <caption class="sr-only">Tiempo estimado por tarea, hoy y después del taller</caption>
+          <thead>
+            <tr>
+              <th scope="col">Tarea</th>
+              <th scope="col">Hoy</th>
+              <th scope="col">Después del taller</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Informe semanal de avance</th>
+              <td class="tabla-comparativa__antes">4 h</td>
+              <td class="tabla-comparativa__despues">40 min</td>
+            </tr>
+            <tr>
+              <th scope="row">Acta de comité</th>
+              <td class="tabla-comparativa__antes">1,5 h</td>
+              <td class="tabla-comparativa__despues">15 min</td>
+            </tr>
+            <tr>
+              <th scope="row">Leer un pliego de 200 págs.</th>
+              <td class="tabla-comparativa__antes">6 h</td>
+              <td class="tabla-comparativa__despues">1 h</td>
+            </tr>
+            <tr>
+              <th scope="row">Matriz de requisitos habilitantes</th>
+              <td class="tabla-comparativa__antes">5 h</td>
+              <td class="tabla-comparativa__despues">1 h</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <!--
+        NOTA IMPORTANTE: estos tiempos son ILUSTRATIVOS y así lo dice el pie de abajo.
+        Si vas a presentarlos como resultados medidos, primero mídelos con un cliente real.
+      -->
+      <p class="panel-nota">Tiempos ilustrativos del tipo de tarea que se trabaja en el taller.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ CURSO DE LANZAMIENTO ============================ -->
+<section class="seccion seccion--clara" id="curso">
+  <div class="contenedor">
+    <header class="seccion__encabezado">
+      <p class="etiqueta">Primer lanzamiento</p>
+      <h2>Presupuestos de obra, APU y comparativos financieros con IA</h2>
+      <p class="seccion__bajada">
+        8 sesiones en vivo de 2 horas, un tema por día. Las primeras 3 son gratis: si te
+        sirven, sigues con las 5 restantes. Si no, no pierdes nada.
+      </p>
+    </header>
+
+    <ul class="cifras-destacadas">
+      <li><strong>8 sesiones</strong><span>en total, una por día</span></li>
+      <li><strong>2 horas</strong><span>por sesión, en vivo</span></li>
+      <li><strong>3 + 5</strong><span>clases gratis y clases con costo</span></li>
+    </ul>
+
+    <div class="rejilla rejilla--2 rutas">
+      <article class="ruta">
+        <p class="ruta__marca">Gratis · Clases 1 a 3</p>
+        <h3>Para empezar sin costo</h3>
+        <ul class="lista-check">
+          <li><strong>Clase 1.</strong> Fundamentos del presupuesto de obra y el APU: qué son y cómo se estructuran.</li>
+          <li><strong>Clase 2.</strong> Presupuesto y APU para propuesta: cómo armarlos rápido para una licitación con ayuda de IA.</li>
+          <li><strong>Clase 3.</strong> Presupuesto y APU para ejecución: control de cantidades y seguimiento durante la obra.</li>
+        </ul>
+      </article>
+
+      <article class="ruta ruta--destacada">
+        <p class="ruta__marca">Con costo · Clases 4 a 8</p>
+        <h3>Para profundizar y aplicarlo a tu proyecto</h3>
+        <ul class="lista-check">
+          <li><strong>Clase 4.</strong> Comparativos de propuestas: análisis comparativo asistido por IA.</li>
+          <li><strong>Clase 5.</strong> Índices financieros del proyecto: qué medir y cómo calcularlos.</li>
+          <li><strong>Clase 6.</strong> Cálculo de utilidad y punto de equilibrio del proyecto.</li>
+          <li><strong>Clase 7.</strong> Taller práctico: presupuesto y APU de un proyecto real tuyo.</li>
+          <li><strong>Clase 8.</strong> Taller práctico: comparativo, índices y utilidad de ese mismo proyecto.</li>
+        </ul>
+        <p class="precio">Inversión: <span class="marcador">[POR CONFIRMAR]</span></p>
+      </article>
+    </div>
+
+    <p class="seccion__bajada curso__nota">
+      Próximo inicio: <span class="marcador">[POR CONFIRMAR]</span> ·
+      Modalidad: <span class="marcador">[POR CONFIRMAR — virtual en vivo o presencial]</span>
+    </p>
+
+    <div class="fila-cta fila-cta--centrado">
+      <a class="boton boton--acento boton--grande" href="#inscripcion">Inscríbeme a las 3 clases gratis</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ DOLOR ============================ -->
+<section class="seccion" id="dolor">
+  <div class="contenedor">
+    <header class="seccion__encabezado">
+      <p class="etiqueta">El problema real</p>
+      <h2>Si trabajas en obra o en licitaciones, esto te suena</h2>
+      <p class="seccion__bajada">
+        Ninguna de estas horas se factura como ingeniería. Son horas administrativas que se
+        comen el tiempo que deberías dedicar a decidir, revisar y construir.
+      </p>
+    </header>
+
+    <ul class="rejilla rejilla--3 tarjetas">
+      <li class="tarjeta">
+        <span class="tarjeta__icono" aria-hidden="true">📄</span>
+        <h3>El informe semanal se vuelve el viernes entero</h3>
+        <p>Copiar avances, pegar fotos, cuadrar cantidades y redactar lo mismo de la semana pasada con otras palabras.</p>
+      </li>
+      <li class="tarjeta">
+        <span class="tarjeta__icono" aria-hidden="true">🗒️</span>
+        <h3>Las actas de comité se acumulan sin firmar</h3>
+        <p>Tomaste notas, pero pasarlas a un acta ordenada con compromisos y responsables toma más que el comité mismo.</p>
+      </li>
+      <li class="tarjeta">
+        <span class="tarjeta__icono" aria-hidden="true">📚</span>
+        <h3>Un pliego de 200 páginas y cinco días para decidir</h3>
+        <p>Y la decisión de presentarse o no depende de que alguien lo lea completo y no se le escape una causal de rechazo.</p>
+      </li>
+      <li class="tarjeta">
+        <span class="tarjeta__icono" aria-hidden="true">✅</span>
+        <h3>La matriz de requisitos habilitantes a mano</h3>
+        <p>Experiencia, capacidad financiera, certificaciones, anexos. Un requisito que se pasa por alto y el proceso se pierde.</p>
+      </li>
+      <li class="tarjeta">
+        <span class="tarjeta__icono" aria-hidden="true">⚖️</span>
+        <h3>Las observaciones llegan con plazo de 48 horas</h3>
+        <p>Hay que responder con sustento técnico y jurídico mientras el resto del equipo sigue en lo suyo.</p>
+      </li>
+      <li class="tarjeta">
+        <span class="tarjeta__icono" aria-hidden="true">🔍</span>
+        <h3>Nadie revisa dos veces los anexos</h3>
+        <p>Cifras que no coinciden entre el formulario económico y la propuesta técnica, fechas mal transcritas, formatos desactualizados.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================ DOS RUTAS ============================ -->
+<section class="seccion seccion--clara" id="programas">
+  <div class="contenedor">
+    <header class="seccion__encabezado">
+      <p class="etiqueta">Los programas</p>
+      <h2>Dos rutas, según dónde te duela más</h2>
+      <p class="seccion__bajada">
+        Se pueden tomar por separado o combinadas. En formato in-company casi siempre se
+        combinan, porque el mismo equipo vive los dos frentes.
+      </p>
+    </header>
+
+    <div class="rejilla rejilla--2 rutas">
+      <article class="ruta">
+        <p class="ruta__marca">Ruta A</p>
+        <h3>Administración de obras civiles</h3>
+        <p class="ruta__para"><strong>Para:</strong> residentes, directores de obra, interventores, coordinadores HSEQ y personal administrativo de obra.</p>
+        <ul class="lista-check">
+          <li>Informes de avance semanal y mensual a partir de tus datos de campo</li>
+          <li>Bitácora de obra: de notas sueltas a un registro ordenado y trazable</li>
+          <li>Actas de comité con compromisos, responsables y fechas extraídos automáticamente</li>
+          <li>Control de cantidades y verificación cruzada contra el presupuesto</li>
+          <li>Redacción de comunicaciones formales a interventoría y cliente</li>
+          <li>Lectura y resumen de contratos: obligaciones, plazos, multas y riesgos</li>
+          <li>Organización de la memoria documental del proyecto</li>
+        </ul>
+      </article>
+
+      <article class="ruta ruta--destacada">
+        <p class="ruta__marca">Ruta B</p>
+        <h3>Licitaciones y presentación de propuestas</h3>
+        <p class="ruta__para"><strong>Para:</strong> profesionales de licitaciones, gerentes comerciales, jurídicos de contratación y equipos que se presentan a procesos públicos y privados.</p>
+        <ul class="lista-check">
+          <li>Lectura asistida de pliegos: objeto, plazos, presupuesto y causales de rechazo en minutos</li>
+          <li>Matriz de requisitos habilitantes: qué piden, qué tenemos, qué falta</li>
+          <li>Decisión de ir o no ir al proceso con criterios explícitos, no por corazonada</li>
+          <li>Redacción de la propuesta técnica y de la metodología</li>
+          <li>Revisión cruzada de anexos y formularios contra el pliego</li>
+          <li>Respuesta a observaciones dentro del plazo</li>
+          <li>Reutilización inteligente de propuestas anteriores sin copiar y pegar errores</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ LOGROS ============================ -->
+<section class="seccion" id="logros">
+  <div class="contenedor">
+    <header class="seccion__encabezado">
+      <p class="etiqueta">El entregable</p>
+      <h2>Con qué te vas del taller</h2>
+      <p class="seccion__bajada">
+        No con apuntes. Con cosas que ya funcionan y que quedan instaladas en tu forma de trabajar.
+      </p>
+    </header>
+
+    <ol class="rejilla rejilla--2 logros">
+      <li class="logro">
+        <h3>Tu biblioteca de instrucciones lista</h3>
+        <p>El conjunto de prompts probados para las tareas que tú repites cada semana, guardados y organizados para reusar.</p>
+      </li>
+      <li class="logro">
+        <h3>Una plantilla de informe funcionando</h3>
+        <p>Armada durante el taller sobre el formato que tu empresa ya usa, no sobre un ejemplo genérico.</p>
+      </li>
+      <li class="logro">
+        <h3>Un pliego real ya procesado</h3>
+        <p>Traes un proceso que estés evaluando y sales con su resumen ejecutivo y su matriz de requisitos.</p>
+      </li>
+      <li class="logro">
+        <h3>Criterio para saber cuándo NO usar IA</h3>
+        <p>Dónde la herramienta se inventa datos, qué hay que verificar siempre y qué nunca debe salir sin firma de un profesional.</p>
+      </li>
+      <li class="logro">
+        <h3>Reglas de manejo de información confidencial</h3>
+        <p>Qué se puede subir y qué no, cómo anonimizar un documento y qué configuración usar para que tu información no alimente modelos ajenos.</p>
+      </li>
+      <li class="logro">
+        <h3>Un plan de adopción para tu equipo</h3>
+        <p>Por dónde empezar, quién lo lidera y cómo medir si de verdad está ahorrando tiempo.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ MODALIDADES ============================ -->
+<section class="seccion seccion--oscura" id="modalidades">
+  <div class="contenedor">
+    <header class="seccion__encabezado">
+      <p class="etiqueta">Formatos</p>
+      <h2>Cómo lo tomamos</h2>
+      <p class="seccion__bajada">
+        El contenido se ajusta al formato, no al revés. Cuéntame tu caso en el diagnóstico y
+        te digo cuál te conviene — incluso si es ninguno.
+      </p>
+    </header>
+
+    <div class="rejilla rejilla--3 planes">
+      <article class="plan">
+        <h3>Taller in-company</h3>
+        <p class="plan__quien">Para constructoras, interventorías, consultoras y entidades.</p>
+        <ul class="lista-check">
+          <li>Grupo cerrado de tu empresa</li>
+          <li>Presencial en tus oficinas o virtual en vivo</li>
+          <li>Casos construidos con tus documentos reales</li>
+          <li>Sesión de seguimiento a las 3 semanas</li>
+        </ul>
+        <p class="precio">Cotización a medida</p>
+        <a class="boton boton--claro" href="#inscripcion">Solicitar propuesta</a>
+      </article>
+
+      <article class="plan plan--destacado">
+        <p class="plan__cinta">Abierto ahora</p>
+        <h3>Cohorte online</h3>
+        <p class="plan__quien">Para profesionales independientes o pequeños equipos.</p>
+        <ul class="lista-check">
+          <li>Primer curso: Presupuestos, APU y comparativos financieros</li>
+          <li>8 sesiones de 2 horas · 3 gratis + 5 con costo</li>
+          <li>Grupo abierto con cupos limitados</li>
+          <li>Canal de preguntas durante el programa</li>
+        </ul>
+        <p class="precio">Próxima cohorte: <span class="marcador">[POR CONFIRMAR]</span></p>
+        <a class="boton boton--acento" href="#curso">Ver el temario completo</a>
+      </article>
+
+      <article class="plan">
+        <h3>Asesoría 1 a 1</h3>
+        <p class="plan__quien">Para quien necesita resolver un proceso puntual, ya.</p>
+        <ul class="lista-check">
+          <li>Sesiones individuales contigo o con tu área</li>
+          <li>Enfocadas en una licitación o una obra concreta</li>
+          <li>Acompañamiento mientras dura el proceso</li>
+          <li>Agenda flexible</li>
+        </ul>
+        <p class="precio">Cotización a medida</p>
+        <a class="boton boton--claro" href="#inscripcion">Hablar del caso</a>
+      </article>
+    </div>
+
+    <p class="modalidades__nota">
+      ¿Todavía no sabes si esto aplica a tu operación? Empieza por el
+      <a href="#inscripcion">diagnóstico gratuito</a>: 30 minutos, sin compromiso, y sales
+      sabiendo qué tres tareas de tu día a día se pueden automatizar primero.
+    </p>
+  </div>
+</section>
+
+<!-- ============================ PROCESO ============================ -->
+<section class="seccion" id="proceso">
+  <div class="contenedor">
+    <header class="seccion__encabezado">
+      <p class="etiqueta">El proceso</p>
+      <h2>Cómo funciona, paso a paso</h2>
+    </header>
+
+    <ol class="pasos">
+      <li class="paso">
+        <span class="paso__numero" aria-hidden="true">1</span>
+        <h3>Diagnóstico</h3>
+        <p>Una conversación de 30 minutos. Me cuentas qué tareas te consumen el tiempo y con qué herramientas trabajan hoy. Sin costo.</p>
+      </li>
+      <li class="paso">
+        <span class="paso__numero" aria-hidden="true">2</span>
+        <h3>Diseño a medida</h3>
+        <p>Armo el contenido sobre tus documentos y tus formatos. Un taller para una interventoría no se parece al de un equipo de licitaciones.</p>
+      </li>
+      <li class="paso">
+        <span class="paso__numero" aria-hidden="true">3</span>
+        <h3>Sesiones prácticas</h3>
+        <p>Todos con el computador abierto trabajando sobre casos reales. Nadie sale con la teoría sin haberla ejecutado al menos una vez.</p>
+      </li>
+      <li class="paso">
+        <span class="paso__numero" aria-hidden="true">4</span>
+        <h3>Acompañamiento</h3>
+        <p>Sesión de seguimiento semanas después, cuando ya aparecieron las dudas reales del uso diario. Ahí es donde la capacitación se sostiene o se pierde.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================ QUIÉN SOY ============================ -->
+<section class="seccion seccion--clara" id="quien-soy">
+  <div class="contenedor perfil">
+    <div class="perfil__foto">
+      <img src="assets/manuel.jpg" alt="Manuel Sastoque" width="680" height="774" loading="lazy">
+    </div>
+
+    <div class="perfil__texto">
+      <p class="etiqueta">Quién dicta esto</p>
+      <h2>Manuel Sastoque</h2>
+      <p class="perfil__titular">
+        Ingeniero civil con más de 30 años dirigiendo obras viales y estructurando
+        licitaciones públicas.
+      </p>
+      <p>
+        Egresado de la Universidad Nacional de Colombia (1994), con especialización en
+        Geotecnia Vial y Pavimentos (Universidad Santo Tomás, 2025). Ha sido Gerente
+        Técnico y Director de Proyectos y Obra en BIOPROTEG S.A.S., Profesional
+        Especializado en la Contraloría de Bogotá —con auditorías a Transmilenio, el
+        Terminal de Transportes y la Empresa Metro de Bogotá— y Director de Obra en
+        consorcios viales en Bogotá, los Llanos Orientales y Boyacá. En ese camino ha
+        liderado la adjudicación de licitaciones públicas por más de USD 7.9 millones,
+        reducido los costos de proyecto entre un 30% y un 40% mediante tecnologías como la
+        estabilización química de suelos, y liderado la implementación de procesos
+        administrativos y licitatorios apoyados en inteligencia artificial dentro de sus
+        propios equipos de obra. Hoy comparte ese conocimiento para que otros ingenieros
+        civiles no tarden treinta años en aprender a recuperar ese tiempo.
+      </p>
+
+      <ul class="perfil__credenciales">
+        <li>Ingeniero Civil, Universidad Nacional de Colombia (1994)</li>
+        <li>Especialización en Geotecnia Vial y Pavimentos, Universidad Santo Tomás (2025)</li>
+        <li>Matrícula profesional CP 2520253072 vigente · Certificado de Ética Profesional, COPNIA</li>
+      </ul>
+
+      <a class="boton boton--fantasma" href="https://www.linkedin.com/in/manuelsastoque-ia" target="_blank" rel="noopener">
+        Ver perfil en LinkedIn
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ FAQ ============================ -->
+<section class="seccion seccion--clara" id="faq">
+  <div class="contenedor contenedor--angosto">
+    <header class="seccion__encabezado">
+      <p class="etiqueta">Preguntas</p>
+      <h2>Lo que todo el mundo pregunta antes de inscribirse</h2>
+    </header>
+
+    <div class="faq">
+      <details>
+        <summary>¿Necesito saber programar?</summary>
+        <div class="faq__cuerpo">
+          <p>No. Ni una línea de código. Todo se hace escribiendo en español, con las
+          herramientas que ya tienes abiertas en el navegador. Si sabes usar Word y Excel,
+          tienes lo que se necesita.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>Mi empresa bloquea ChatGPT. ¿Esto me sirve igual?</summary>
+        <div class="faq__cuerpo">
+          <p>Sí, y de hecho es una de las conversaciones más útiles del taller. Vemos qué
+          opciones existen cuando hay restricciones corporativas: herramientas con acuerdos
+          empresariales, versiones que no usan tus datos para entrenar, y qué argumentos
+          presentarle al área de TI o de riesgos para levantar el bloqueo con criterios
+          técnicos.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Qué herramientas se usan?</summary>
+        <div class="faq__cuerpo">
+          <p>Se trabaja con las herramientas de IA conversacional más usadas y con las que
+          permiten procesar documentos largos como pliegos y contratos. La selección exacta
+          se define en el diagnóstico, según lo que tu empresa tenga permitido y lo que ya
+          esté pagando. No se vende ninguna herramienta ni hay comisión de por medio.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Es presencial o virtual?</summary>
+        <div class="faq__cuerpo">
+          <p>Ambas. El taller in-company puede ser presencial en tus oficinas o virtual en
+          vivo. Las cohortes abiertas son virtuales con grabación. La asesoría 1 a 1 se
+          agenda como te sirva.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Entregan certificado?</summary>
+        <div class="faq__cuerpo">
+          <p class="marcador">[POR CONFIRMAR — define si entregas certificado de asistencia,
+          si lleva intensidad horaria y si hay algún aval institucional. Si no vas a
+          entregar certificado, dilo aquí sin rodeos; a buena parte de este público le
+          importa menos de lo que uno cree.]</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿Qué pasa con la información confidencial de mis proyectos?</summary>
+        <div class="faq__cuerpo">
+          <p>Es un tema del programa, no un anexo. Se ve qué información nunca debe subirse
+          a una herramienta pública, cómo anonimizar un documento antes de procesarlo, y qué
+          configuraciones evitan que tus datos se usen para entrenar modelos. Para el
+          taller puedes traer documentos con los datos sensibles ya tachados: el ejercicio
+          funciona igual.</p>
+        </div>
+      </details>
+
+      <details>
+        <summary>¿La IA no se inventa datos? ¿Cómo confío en un informe que salga de ahí?</summary>
+        <div class="faq__cuerpo">
+          <p>Sí se inventa datos, y por eso es parte central del taller. Ninguna de estas
+          herramientas reemplaza tu firma ni tu responsabilidad profesional. Lo que se
+          enseña es a usarlas donde son confiables (redactar, resumir, estructurar,
+          comparar) y a verificar siempre lo que salga antes de que lleve tu nombre.</p>
+        </div>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ============================ INSCRIPCIÓN ============================ -->
+<section class="seccion seccion--oscura" id="inscripcion">
+  <div class="contenedor contenedor--angosto">
+    <header class="seccion__encabezado">
+      <p class="etiqueta">Siguiente paso</p>
+      <h2>Agenda tu diagnóstico gratuito</h2>
+      <p class="seccion__bajada">
+        30 minutos, sin costo y sin compromiso. Déjame tus datos y te escribo para coordinar
+        la hora.
+      </p>
+    </header>
+
+    <form class="formulario" id="formLead" novalidate>
+      <div class="campo">
+        <label for="nombre">Nombre completo <span class="req" aria-hidden="true">*</span></label>
+        <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+        <p class="campo__error" data-error-de="nombre" hidden></p>
+      </div>
+
+      <div class="campo-fila">
+        <div class="campo">
+          <label for="correo">Correo <span class="req" aria-hidden="true">*</span></label>
+          <input type="email" id="correo" name="correo" autocomplete="email" required>
+          <p class="campo__error" data-error-de="correo" hidden></p>
+        </div>
+        <div class="campo">
+          <label for="telefono">WhatsApp <span class="req" aria-hidden="true">*</span></label>
+          <input type="tel" id="telefono" name="telefono" autocomplete="tel" inputmode="tel" placeholder="300 000 0000" required>
+          <p class="campo__error" data-error-de="telefono" hidden></p>
+        </div>
+      </div>
+
+      <div class="campo-fila">
+        <div class="campo">
+          <label for="empresa">Empresa u organización</label>
+          <input type="text" id="empresa" name="empresa" autocomplete="organization">
+        </div>
+        <div class="campo">
+          <label for="ciudad">Ciudad</label>
+          <input type="text" id="ciudad" name="ciudad" autocomplete="address-level2">
+        </div>
+      </div>
+
+      <div class="campo-fila">
+        <div class="campo">
+          <label for="rol">Tu rol <span class="req" aria-hidden="true">*</span></label>
+          <select id="rol" name="rol" required>
+            <option value="">Selecciona…</option>
+            <option>Residente de obra</option>
+            <option>Director de obra</option>
+            <option>Interventor</option>
+            <option>Profesional de licitaciones</option>
+            <option>Gerente o dirección</option>
+            <option>Área jurídica o contratación</option>
+            <option>Independiente</option>
+            <option>Estudiante o recién egresado</option>
+            <option>Otro</option>
+          </select>
+          <p class="campo__error" data-error-de="rol" hidden></p>
+        </div>
+        <div class="campo">
+          <label for="equipo">¿A cuántas personas capacitarías?</label>
+          <select id="equipo" name="equipo">
+            <option value="">Selecciona…</option>
+            <option>Solo yo</option>
+            <option>2 a 5</option>
+            <option>6 a 15</option>
+            <option>16 a 40</option>
+            <option>Más de 40</option>
+          </select>
+        </div>
+      </div>
+
+      <fieldset class="campo">
+        <legend>¿Qué te interesa? <span class="req" aria-hidden="true">*</span></legend>
+        <div class="opciones">
+          <label class="opcion"><input type="checkbox" name="interes" value="Administración de obra"> Administración de obra</label>
+          <label class="opcion"><input type="checkbox" name="interes" value="Licitaciones"> Licitaciones y propuestas</label>
+          <label class="opcion"><input type="checkbox" name="interes" value="Ambos"> Ambos temas</label>
+        </div>
+        <p class="campo__error" data-error-de="interes" hidden></p>
+      </fieldset>
+
+      <fieldset class="campo">
+        <legend>Modalidad que te sirve</legend>
+        <div class="opciones">
+          <label class="opcion"><input type="checkbox" name="modalidad" value="Curso Presupuestos y APU (3 clases gratis)"> Curso Presupuestos y APU (3 clases gratis)</label>
+          <label class="opcion"><input type="checkbox" name="modalidad" value="In-company"> Taller in-company</label>
+          <label class="opcion"><input type="checkbox" name="modalidad" value="Asesoría 1 a 1"> Asesoría 1 a 1</label>
+          <label class="opcion"><input type="checkbox" name="modalidad" value="Aún no sé"> Aún no sé</label>
+        </div>
+      </fieldset>
+
+      <div class="campo">
+        <label for="mensaje">Cuéntame tu caso (opcional)</label>
+        <textarea id="mensaje" name="mensaje" rows="3" placeholder="Ej.: somos una constructora de 20 personas y perdemos mucho tiempo en informes de interventoría."></textarea>
+      </div>
+
+      <div class="consentimientos">
+        <label class="opcion opcion--consent">
+          <input type="checkbox" id="habeas" name="habeas" required>
+          <span>Autorizo el tratamiento de mis datos personales conforme a la <strong>Ley 1581 de 2012</strong> para ser contactado con información sobre estas capacitaciones. <span class="req" aria-hidden="true">*</span></span>
+        </label>
+        <label class="opcion opcion--consent">
+          <input type="checkbox" id="politica" name="politica" required>
+          <span>He leído y acepto la <a href="#politica-datos">política de tratamiento de datos</a>. <span class="req" aria-hidden="true">*</span></span>
+        </label>
+        <p class="campo__error" data-error-de="consentimiento" hidden></p>
+      </div>
+
+      <button type="submit" class="boton boton--acento boton--grande boton--bloque" id="btnEnviar" disabled aria-describedby="ayudaEnvio">
+        Enviar y agendar
+      </button>
+      <p class="formulario__ayuda" id="ayudaEnvio">Marca las dos autorizaciones para habilitar el envío.</p>
+      <p class="formulario__estado" id="estadoEnvio" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============================ FOOTER ============================ -->
+<footer class="pie" id="contacto">
+  <div class="contenedor pie__grid">
+    <div>
+      <p class="pie__marca">Manuel Sastoque</p>
+      <p>Capacitación en IA aplicada a ingeniería civil:<br>administración de obra y licitaciones.</p>
+    </div>
+
+    <div>
+      <h2 class="pie__titulo">Contacto</h2>
+      <ul class="pie__lista">
+        <li><a href="mailto:msastoquec@gmail.com">msastoquec@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/manuelsastoque-ia" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="#inscripcion">Agendar diagnóstico</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="pie__titulo">Tratamiento de datos</h2>
+      <p class="pie__legal">
+        Tus datos se usan solo para contactarte sobre esta capacitación.
+        <a href="#politica-datos">Lee la política completa</a>.
+      </p>
+    </div>
+  </div>
+
+  <div class="contenedor">
+    <details class="pie__politica" id="politica-datos">
+      <summary>Política de tratamiento de datos personales</summary>
+      <div class="pie__politica-cuerpo">
+        <p><strong>1. Responsable del tratamiento.</strong> Manuel Sastoque, persona natural,
+        contacto <a href="mailto:msastoquec@gmail.com">msastoquec@gmail.com</a>, dedicado a la
+        prestación de servicios de capacitación en inteligencia artificial aplicada a la
+        ingeniería civil, es el responsable del tratamiento de los datos personales
+        recolectados a través de este sitio.</p>
+
+        <p><strong>2. Datos que se recolectan.</strong> A través del formulario de inscripción
+        se recolectan: nombre, correo electrónico, número de WhatsApp, empresa u
+        organización, ciudad, rol profesional, tamaño del equipo a capacitar, temas de
+        interés, modalidad de interés y el mensaje que el titular decida escribir
+        voluntariamente. No se recolectan datos sensibles ni datos de menores de edad.</p>
+
+        <p><strong>3. Finalidad del tratamiento.</strong> Los datos se usan exclusivamente
+        para: (i) contactar al titular y coordinar el diagnóstico gratuito o la capacitación
+        solicitada; (ii) enviarle información comercial relacionada con estos programas de
+        capacitación; y (iii) gestionar la relación comercial que se derive de dicho
+        contacto. Los datos no se venden, alquilan ni comparten con terceros para fines
+        distintos a los aquí descritos, salvo requerimiento de autoridad competente.</p>
+
+        <p><strong>4. Derechos del titular.</strong> Conforme al artículo 8 de la Ley 1581
+        de 2012, como titular de los datos tienes derecho a:</p>
+        <ul class="pie__politica-lista">
+          <li>Conocer, actualizar y rectificar tus datos personales.</li>
+          <li>Solicitar prueba de la autorización otorgada.</li>
+          <li>Ser informado sobre el uso que se le ha dado a tus datos.</li>
+          <li>Presentar quejas ante la Superintendencia de Industria y Comercio (SIC) por
+          infracciones a la ley.</li>
+          <li>Revocar la autorización y/o solicitar la supresión de tus datos, cuando no
+          exista un deber legal o contractual que obligue a conservarlos.</li>
+          <li>Acceder de forma gratuita a tus datos personales.</li>
+        </ul>
+
+        <p><strong>5. Cómo ejercer estos derechos.</strong> Escribe a
+        <a href="mailto:msastoquec@gmail.com">msastoquec@gmail.com</a> indicando tu nombre
+        completo, el derecho que deseas ejercer y una descripción de tu solicitud. Las
+        consultas se resuelven en un máximo de 10 días hábiles y los reclamos en un máximo
+        de 15 días hábiles, contados a partir de la recepción de la solicitud, plazos que
+        podrán prorrogarse conforme a lo previsto en la ley cuando así se informe al
+        titular.</p>
+
+        <p><strong>6. Tiempo de conservación.</strong> Los datos se conservan mientras exista
+        una relación comercial o una finalidad legítima que lo justifique, o hasta que el
+        titular solicite su supresión, lo que ocurra primero.</p>
+
+        <p><strong>7. Seguridad de la información.</strong> Se adoptan medidas razonables,
+        técnicas y administrativas para proteger los datos personales frente a pérdida, uso
+        indebido, acceso no autorizado, alteración o divulgación.</p>
+
+        <p><strong>8. Cambios en esta política.</strong> Cualquier modificación sustancial
+        a esta política será publicada en esta misma página.</p>
+
+        <p class="pie__politica-fecha">Última actualización: 30 de julio de 2026.</p>
+      </div>
+    </details>
+  </div>
+
+  <div class="contenedor pie__base">
+    <p>© <span id="anio">2026</span> Manuel Sastoque. Todos los derechos reservados.</p>
+  </div>
+</footer>
+
+<!-- Botón flotante de WhatsApp -->
+<a class="wa-flotante" id="waFlotante" href="#inscripcion" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 32 32" width="26" height="26" aria-hidden="true" focusable="false">
+    <path fill="currentColor" d="M16.1 3C8.9 3 3.1 8.8 3.1 16c0 2.3.6 4.5 1.7 6.4L3 29l6.8-1.8c1.9 1 4 1.6 6.3 1.6 7.2 0 13-5.8 13-13S23.3 3 16.1 3zm0 23.6c-2 0-4-.5-5.7-1.6l-.4-.2-4 1.1 1.1-3.9-.3-.4a10.6 10.6 0 01-1.6-5.6c0-5.9 4.9-10.7 10.9-10.7 2.9 0 5.6 1.1 7.7 3.1a10.6 10.6 0 013.2 7.6c0 5.9-4.9 10.6-10.9 10.6zm6-8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.3 1.4 3.5c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 1.9-.8 2.2-1.5.3-.8.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/>
+  </svg>
+  <span class="wa-flotante__texto">Escríbeme</span>
+</a>
+
+<script src="js/main.js"></script>
+</body>
+</html>
