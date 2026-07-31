@@ -20,6 +20,7 @@
   --gris-100: #F4F6F8;
   --blanco:   #FFFFFF;
   --alerta:   #B3261E;
+  --turquesa: #0D7D6C; /* tono tomado de la red del logotipo, para el eslogan del hero */
 
   /* Tipografía */
   --f-titulo: "Sora", "Segoe UI", system-ui, sans-serif;
@@ -266,19 +267,24 @@ a { color: var(--azul-700); text-decoration-thickness: 1px; text-underline-offse
 }
 .hero__grid { display: grid; gap: var(--e6); }
 
-.hero__marca-fila {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: var(--e3);
-  margin-bottom: var(--e2);
+.hero__eslogan {
+  font-family: var(--f-titulo);
+  font-size: clamp(1.3rem, 3.4vw, 1.85rem);
+  font-weight: 700;
+  letter-spacing: .01em;
+  text-transform: uppercase;
+  color: var(--turquesa);
+  margin: 0 0 var(--e3);
+  line-height: 1.2;
 }
-.hero__logo {
-  display: none;
-  width: auto;
+
+.hero__logo-panel {
+  display: block;
+  width: 170px;
   height: auto;
+  margin: 0 auto var(--e4);
   border-radius: var(--radio-sm);
-  flex-shrink: 0;
+  box-shadow: var(--sombra);
 }
 
 .hero__bajada { font-size: 1.1rem; color: var(--gris-600); max-width: 58ch; }
@@ -706,11 +712,6 @@ a { color: var(--azul-700); text-decoration-thickness: 1px; text-underline-offse
 @media (min-width: 768px) {
   body { font-size: 18px; }
   .seccion { padding: var(--e8) 0; }
-
-  /* El logo se repite junto a la etiqueta superior solo desde tablet: en
-     móvil, la etiqueta ya ocupa casi todo el ancho y no queda espacio limpio
-     para ponerlo al lado sin que se vea apretado. */
-  .hero__logo { display: block; width: 150px; }
 
   .hamburguesa { display: none; }
   .nav {
