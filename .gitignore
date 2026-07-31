@@ -2,3 +2,8 @@
 Thumbs.db
 *.log
 node_modules/
+
+# Fuente original del logo (1.1MB): los recortes que usa el sitio ya están
+# en assets/logo.jpg y assets/favicon-logo.jpg. Se deja en el disco por si
+# hace falta recortar de nuevo, pero no hace falta en el repo.
+/LOGO.png
